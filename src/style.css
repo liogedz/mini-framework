@@ -1,0 +1,110 @@
+/* Global styles */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f0f0;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+#app {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  width: 600px;
+  max-width: 100%;
+}
+
+/* Input field styling */
+input#new-task {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+/* Style for the todo list */
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  align-items: center;  /* Aligns the checkbox and text vertically */
+  padding: 10px 0;      /* Adds some space between list items */
+  border-bottom: 1px solid #eee;
+}
+
+li:last-child {
+  border-bottom: none;
+}
+
+li input[type="checkbox"] {
+  margin-right: 15px;  /* Adds space between the checkbox and the text */
+  transform: scale(1.2); /* Enlarges the checkbox */
+}
+
+li span {
+  font-size: 18px;     /* Adjust font size of the todo text */
+}
+
+.completed {
+  text-decoration: line-through;  /* Adds strikethrough for completed tasks */
+  color: #bbb;  /* Changes color for completed tasks */
+}
+
+/* Footer styling */
+footer.footer {
+  display: flex;
+  justify-content: space-between;
+  padding-top: 10px;
+  border-top: 1px solid #ddd;
+  margin-top: 20px;
+}
+
+footer span.todo-count {
+  font-size: 14px;
+  color: #333;
+}
+
+footer button {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 5px 10px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+footer button:hover {
+  background-color: #f0f0f0;
+}
+
+footer button:focus {
+  outline: none;
+  border-color: #999;
+}
+
+footer button.active {
+  border-color: #007bff;
+  color: #007bff;
+}
+
+/* General utility */
+button {
+  cursor: pointer;
+}
+button.active {
+  background-color: #007bff;
+  color: white !important;
+  border-color: #007bff;
+  padding: 5px 10px;
+}
